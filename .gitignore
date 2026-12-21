@@ -1,0 +1,17 @@
+# Environments
+.venv/
+*-env/
+
+# Data & large artifacts
+data/
+*.h5ad
+*.h5
+
+# Papers & textbooks (copyrighted, large)
+*.pdf
+
+# Notebooks / OS
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+CLAUDE.md
